@@ -23,3 +23,7 @@ This portfolio exists to give collaborators, mentors, and organizations an immed
 ---
 
 *Mphathisi Ndlovu — Building Sovereign, Useful Software.*
+
+---
+
+*Built by **Mphathisi Ndlovu** (`Teqmaster` / `Mphatic`) under **M.P.A.S** · [mphathisi.com](https://mphathisi.com) · [iDevMight29K](https://idevmight29k.vercel.app) · [@theteqmaster-cyber](https://github.com/theteqmaster-cyber)*
